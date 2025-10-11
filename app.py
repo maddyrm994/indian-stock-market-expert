@@ -156,7 +156,7 @@ def render_stock_analysis_page():
 
     col1, col2 = st.columns([3, 1])
     with col1:
-        stock_symbol_input = st.text_input("Enter Stock Symbol (e.g., RELIANCE, TCS)", "RELIANCE").upper()
+        stock_symbol_input = st.text_input("Enter Stock Symbol (e.g., RELIANCE, TCS)", "TCS").upper()
     with col2:
         exchange = st.selectbox("Select Exchange", ["NSE", "BSE"])
 
@@ -241,3 +241,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
