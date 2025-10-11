@@ -6,7 +6,7 @@ from datetime import datetime
 
 # --- Page Configuration ---
 st.set_page_config(
-    page_title="Indian Stock Market Expert",
+    page_title="Indian Stock Market Analyzer",
     page_icon="🇮🇳",
     layout="wide"
 )
@@ -105,7 +105,7 @@ def render_live_market_page():
 # --- PAGE 2: STOCK PREDICTION / SCREENER ---
 # ==================================================================================================
 def render_stock_prediction_page():
-    st.title("📈 Stock Screener & Prediction")
+    st.title("📈 Stock Screener")
     st.warning("**Disclaimer:** This is not financial advice. The predictions are based on a simple technical analysis strategy (Moving Average Crossover) and should be used for informational purposes only.")
 
     st.header("Strategy: The Golden Cross")
@@ -239,4 +239,5 @@ def main():
     page_function()
     
 if __name__ == "__main__":
+
     main()
